@@ -5,7 +5,6 @@
 > **Kiến trúc cốt lõi:** **3-Tier Architecture** | **Java RMI (Bài 9)** | **Java Serialization (Bài 6)** | **Đa luồng & Đồng bộ (Bài 3)** | **Microsoft SQL Server (Transact-SQL)** | **Web Gateway**
 
 ---
-
 ## 🌟 1. GIỚI THIỆU TỔNG QUAN
 
 Dự án **Hệ thống Quản lý Thư viện Trường học Từ xa** được nhóm em thiết kế và xây dựng theo chuẩn mực môn học Lập trình mạng máy tính (CMP180):
