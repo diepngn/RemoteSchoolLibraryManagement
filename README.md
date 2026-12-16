@@ -1,7 +1,7 @@
 # 📚 HỆ THỐNG QUẢN LÝ THƯ VIỆN TRƯỜNG HỌC TỪ XA (REMOTE SCHOOL LIBRARY MANAGEMENT)
 > **Distributed Remote School Library Management System**  
 > **Học phần:** CMP180 – Lập trình mạng máy tính  
-> **Nhóm thực hiện:** Nhóm em  
+> **Nhóm thực hiện:** Nhóm GG
 > **Kiến trúc cốt lõi:** **3-Tier Architecture** | **Java RMI (Bài 9)** | **Java Serialization (Bài 6)** | **Đa luồng & Đồng bộ (Bài 3)** | **Microsoft SQL Server (Transact-SQL)** | **Web Gateway**
 
 ---
